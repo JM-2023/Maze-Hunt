@@ -2,6 +2,10 @@
 
 **Halfway project review:**[Click Here](https://drive.google.com/file/d/1ZSAfCC6HPMZSVZJq6Y39NQoFOMhymFpC/view?usp=sharing)
 
+The Google Drive share expired, so the original Unity demo recording is no longer available. I ported Maze Hunt to the web as **Dead End** so you can play it yourself.
+
+[Play Dead End in your browser](https://jm-2023.github.io/Dead-End/) · [View the Dead End repository](https://github.com/JM-2023/Dead-End)
+
 ---
 
 ## Description of Current Target for the Game
